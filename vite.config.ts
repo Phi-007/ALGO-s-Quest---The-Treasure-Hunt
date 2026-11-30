@@ -5,6 +5,7 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
+  base: '/ALGO-s-Quest---The-Treasure-Hunt/',
   return {
     plugins: [
       react(),
