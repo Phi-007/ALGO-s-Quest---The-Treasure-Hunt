@@ -1,11 +1,13 @@
 # 🎓 UNIVERSITY ASSIGNMENT
 
 > **📚 This project was built as part of a university assignment for Professor Faten.**
-> Scroll down to read a personal note for her. 👇
+> Submitted by students: **Laozan Essmael ID: 6199 & Joury Deeba: 6990**
+> Scroll down to read a personal notes. 👇
 
 ---
+# 🎮 Live Demo:
 
-### 🎮 **[▶️ Try the Live Demo Here](https://phi-007.github.io/ALGO-s-Quest---The-Treasure-Hunt/)** 🎮
+### 🎮 **[▶️ Try The Game Here](https://phi-007.github.io/ALGO-s-Quest---The-Treasure-Hunt/)** 🎮
 
 ---
 
@@ -21,9 +23,9 @@ Welcome to **ALGO's Quest**, a gamified algorithm-learning adventure built as a 
 
 ---
 
-## 💌 A Note for Professor Enas
+## 💌 A Note for Professor Faten
 
-> **Dear Professor Enas,**
+> **Dear Professor Faten,**
 >
 > This project started as your assignment—but somewhere between the first commit and the final treasure chest, it became something we genuinely loved building. We hope it reflects the effort, curiosity, and care you've encouraged in us throughout the course.
 >
@@ -79,8 +81,8 @@ cp .env.example .env
 
 # 4. Set sail
 npm run dev
-
 ```
-## You can also run it locally:
-1. Download & Extract the repo.
-2. Open the `index.html` file with a Live Server extension on VS Code.
+
+## 💻 Run Locally:
+1. Download & Extract the repo files.
+2. Open `index.html` file with a Live Server extension on VS Code.
