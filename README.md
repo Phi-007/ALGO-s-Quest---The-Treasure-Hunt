@@ -1,6 +1,6 @@
 # 🎓 UNIVERSITY ASSIGNMENT
 
-> **📚 This project was built as part of a university assignment for Professor Enas.**
+> **📚 This project was built as part of a university assignment for Professor Faten.**
 > Scroll down to read a personal note for her. 👇
 
 ---
